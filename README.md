@@ -1,4 +1,4 @@
-# DodgeBall Restart + No FastAPI
+# DodgeBall Restart
 
 Versi ini menambahkan restart match dari client dan web tanpa restart server/cmd.
 
